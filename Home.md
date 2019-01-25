@@ -1,0 +1,2 @@
+Welcome to the RetPC wiki!
+HSYNC VSYNC REEEEEEEEEEEEEEEE
